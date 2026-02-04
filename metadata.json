@@ -1,0 +1,5 @@
+{
+  "name": "OpsFlow Marketing Tile",
+  "description": "An animated, data-driven visualization component representing a marketing operations hub. This component, extracted from a larger landing page, showcases key metrics like data accuracy and throughput using dynamic visuals and smooth animations powered by Framer Motion. It's designed to be a self-contained, high-performance UI element for modern web applications.",
+  "requestFramePermissions": []
+}
