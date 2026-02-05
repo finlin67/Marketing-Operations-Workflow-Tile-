@@ -1,5 +1,5 @@
+'use client';
 
-import React from 'react';
 import { motion } from 'framer-motion';
 import { SlidersHorizontal, Database, CheckCircle2, Zap } from 'lucide-react';
 

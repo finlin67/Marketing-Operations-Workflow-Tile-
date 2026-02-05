@@ -1,5 +1,3 @@
-
-import React from 'react';
 import MarketingOperationsTile from './components/MarketingOperationsTile';
 import { Network, Code, BarChart3, Shield, Sparkles } from 'lucide-react';
 
